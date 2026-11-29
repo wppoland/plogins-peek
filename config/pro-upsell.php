@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'All Peek PRO roadmap features ship in the current release.',
-        'pl' => 'Wszystkie funkcje PRO z roadmapy Peek są dostępne w bieżącym wydaniu.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Recently viewed', 'desc' => 'Peek > Recently Viewed: product count, columns, heading and auto-insert. [peek_recently_viewed] shortcode anywhere.'],
