@@ -1,6 +1,6 @@
 === Peek - Product Preview for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, quick view, product quick view, product modal, quick shop
+Tags: quick view, woocommerce quick view, quickview, products quick view, product quick view
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
