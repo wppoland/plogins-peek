@@ -154,6 +154,12 @@ Plogins Peek is fully translatable and ships the `plogins-peek.pot` template. Tr
 = 1.0.23 =
 Security release. The quick view no longer shows password-protected products to visitors who have not entered the password.
 
+== Privacy ==
+
+Peek stores its settings in your WordPress database; it sets no cookies, stores no customer data and sends nothing off-site, because its quick view loads product data from your own site.
+
+Full details: [plogins.com/plogins-peek/privacy/](https://plogins.com/plogins-peek/privacy/)
+
 == Changelog ==
 
 = 1.1.13 =

@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Plugins - Peek &#8211; Product Preview for WooCommerce - "
 "Stable (latest release)\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-peek\n"
-"POT-Creation-Date: 2026-10-23T18:40:23+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:53+00:00\n"
 "PO-Revision-Date: 2026-07-28 18:47:57+0000\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -623,6 +623,12 @@ msgstr ""
 #: templates/quick-view-content.php:134
 msgid "Product preview"
 msgstr "Vista previa del producto"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:498
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Plogins Peek for WooCommerce"
 #~ msgstr "Plogins Peek para WooCommerce"

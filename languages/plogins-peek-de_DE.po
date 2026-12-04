@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Plogins Peek for WooCommerce 0.3.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-peek\n"
-"POT-Creation-Date: 2026-10-23T18:40:23+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:53+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:25:09+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -627,6 +627,12 @@ msgstr ""
 #: templates/quick-view-content.php:134
 msgid "Product preview"
 msgstr "Produktvorschau"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:498
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Plogins Peek for WooCommerce"
 #~ msgstr "Plogins Peek für WooCommerce"
